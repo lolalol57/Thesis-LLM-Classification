@@ -1,0 +1,39 @@
+# Environment and local configuration
+.env
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Notebook state
+.ipynb_checkpoints/
+
+# Generated benchmark outputs
+results/
+outputs/
+*.log
+*.csv
+
+# Training artifacts
+checkpoints/
+checkpoint-*/
+runs/
+wandb/
+mlruns/
+models/
+artifacts/
+*.pt
+*.pth
+*.bin
+*.safetensors
+adapter_model.safetensors
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
